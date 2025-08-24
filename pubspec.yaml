@@ -1,0 +1,29 @@
+name: hand_3d_viewer
+description: A Flutter app for 3D hand bone manipulation
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # WebView for running Three.js
+  webview_flutter: ^4.4.2
+  
+  # UI components
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Add your GLB file here
+  assets:
+    - assets/models/rigged_lowpoly_hand.glb
